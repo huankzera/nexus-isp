@@ -1,0 +1,11 @@
+# Backend
+venv/
+__pycache__/
+*.pyc
+.env
+nexus.db
+
+# Frontend
+node_modules/
+.next/
+out/
